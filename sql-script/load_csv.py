@@ -5,7 +5,7 @@ BASE_DIR = Path(__file__).parent.parent
 full = BASE_DIR / "dataset" / "mercedes_benz_sales_2020_2025.csv"
 sample = BASE_DIR / "dataset" / "sample_mercedes_sales.csv"
 
-source = full   # change from sample to full in order to run on the whole 12M-row dataset which needs to be downloaded from Kaggle.
+source = sample   # change from sample to full in order to run on the whole 12M-row dataset which needs to be downloaded from Kaggle.
 
 con = duckdb.connect(str(BASE_DIR / "mercedes.duckdb"))
 
