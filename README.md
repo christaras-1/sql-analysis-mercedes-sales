@@ -28,13 +28,13 @@ The full file is too large for GitHub, so the repo includes a 100,000-row random
 
 ## Findings (full 12M-row data)
 
-- **Q1:** units peaked in 2023 (2.30M) and 2025 is about 17% below that. List-price revenue grew from $169.6bn in 2020 to $242.9bn in 2023. Revenue growth outpaces unit growth in up years, in line with the built-in annual price inflation.
-- **Q2:** electric goes from no sales in 2020 to 30% of units in 2025, while diesel falls from 30% to 10%. The shares are suspiciously round (30/2/68, 28/2/8/62, and so on), which shows the generator fixes the mix per year.
-- **Q3:** average price falls into three tiers (about $68k, $114k and $256k) and every model in a tier has almost the same average price. An A-Class costs the same as a CLS, so price is driven by tier, not by model. Horsepower does vary sensibly by model.
+- **Q1:** Units fell from 2.30M in 2023 to 1.90M in 2025. List-price revenue grew from $169.6bn in 2020 to $242.9bn in 2023. Revenue growth outpaces unit growth in up years, in line with the built-in annual price inflation.
+- **Q2:** Electric goes from no sales in 2020 to 30% of units in 2025, while diesel falls from 30% to 10%. The shares are suspiciously round (30/2/68, 28/2/8/62, and so on), which shows the generator fixes the mix per year.
+- **Q3:** Average price falls into three tiers (about $68k, $114k and $256k) and every model in a tier has almost the same average price. An A-Class costs the same as a CLS, so price is driven by tier, not by model. Horsepower does vary sensibly by model.
 - **Q4:** GLC is the best-selling model in every year, with A-Class, C-Class and GLE filling the other top-3 places.
 - **Q5:** 56% of units sit in the $50k-$100k band and 8.6% are above $200k.
 - **Q6:** 85% of cars are turbo. Turbo adds only about 6 hp and about $5.7k to the average price.
-- **Q7:** average price is virtually identical across fuel types in every year, so there is no electric price premium. The only upward drift is the built-in inflation.
+- **Q7:** Average price is virtually identical across fuel types in every year, so there is no electric price premium. The only upward drift is the built-in inflation.
 
 ## Repository structure
 
