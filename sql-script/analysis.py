@@ -2,7 +2,7 @@ import duckdb
 from pathlib import Path
 from helpers import show, export_to_excel
 
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).parent.parent
 con = duckdb.connect(str(BASE_DIR / "mercedes.duckdb"), read_only=True)
 
 queries = {
@@ -95,5 +95,10 @@ for name, sql in queries.items():
     print(name)
     show(con, sql)
 
-export_to_excel(con, queries, BASE_DIR / "mercedes_analysis.xlsx")
-print("Saved mercedes_analysis.xlsx")
+rows = con.execute("SELECT COUNT(*) FROM sales").fetchone()[0]
+label = "full" if rows > 1_000_000 else "sample" # The sample has 100k rows and the full data 12M, so 1M cleanly separates them
+out_path = BASE_DIR / "output" / f"{label}_mercedes_analysis.xlsx"
+out_path.parent.mkdir(exist_ok=True)
+
+export_to_excel(con, queries, out_path)
+print(f"Saved {out_path.name}")
