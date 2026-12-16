@@ -73,6 +73,7 @@ queries = {
     # Q6: Does turbo carry a premium in horsepower and price?
     "Q6 Turbo premium": """
         SELECT turbo, COUNT(*) AS units,
+            ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (), 1) AS share_pct,
             ROUND(AVG(horsepower)) AS avg_hp,
             ROUND(AVG(base_price_usd)) AS avg_price
         FROM sales
