@@ -1,0 +1,3 @@
+*.duckdb
+dataset/*.csv
+!dataset/sample_mercedes_sales.csv
